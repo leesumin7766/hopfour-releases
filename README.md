@@ -7,8 +7,8 @@ Windows 탐색기의 장점을 그대로 쓰면서 **최대 4분할 + 탭**을 �
 ## 다운로드와 실행
 
 1. [Releases](../../releases)에서 최신 버전의 `Hopfour.exe`를 받습니다.
-2. **.NET 8 Desktop Runtime**을 설치합니다. 설치되어 있지 않으면 실행 시 안내가 나옵니다.
-   - 다운로드: https://dotnet.microsoft.com/download/dotnet/8.0 에서 "Desktop Runtime"
+2. **.NET 10 Desktop Runtime**을 설치합니다. 설치되어 있지 않으면 실행 시 안내가 나옵니다.
+   - 다운로드: https://dotnet.microsoft.com/download/dotnet/10.0 에서 "Desktop Runtime"
 3. `Hopfour.exe`를 더블클릭해서 실행합니다. 별도 설치 과정은 없습니다.
 
 ## 파일이 변조되지 않았는지 확인하기 (권장)
@@ -32,5 +32,5 @@ Get-Content .\Hopfour.exe.sha256
 
 ## 문제가 생기면
 
-- 실행이 안 되면 .NET 8 Desktop Runtime이 설치되어 있는지 먼저 확인하세요.
+- 실행이 안 되면 .NET 10 Desktop Runtime이 설치되어 있는지 먼저 확인하세요.
 - 문제를 발견하면 이 저장소의 **Issues**에 남겨 주세요. 재현 방법(사용한 Windows 버전, 어떤 작업을 했는지)을 적어 주시면 도움이 됩니다.
