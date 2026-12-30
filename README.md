@@ -1,36 +1,33 @@
 # Hopfour
 
-Windows 탐색기의 장점을 그대로 쓰면서 **최대 4분할 + 탭**을 지원하는 가벼운 한국어 파일 관리자입니다.
+**최대 4분할 + 탭**을 지원하는 가벼운 한국어 파일 관리자입니다. (Windows 10/11, 64비트)
 
-이 저장소는 **배포용**입니다. 소스 코드는 포함되어 있지 않으며, 실행 파일은 [Releases](../../releases)에서 받을 수 있습니다.
+## 설치
 
-## 다운로드와 실행
+1. **[Hopfour.exe 내려받기](https://github.com/leesumin7766/hopfour-releases/releases/latest/download/Hopfour.exe)**
+2. 다운로드가 끝나면 브라우저의 다운로드 알림에서 **파일 열기**를 누릅니다.
+3. "Hopfour 를 이 PC에 설치할까요?" 창에서 **설치**를 누릅니다. 바로 가기가 만들어지고 Hopfour가 열립니다.
 
-1. [Releases](../../releases)에서 최신 버전의 `Hopfour.exe`를 받습니다.
-2. **.NET 10 Desktop Runtime**을 설치합니다. 설치되어 있지 않으면 실행 시 안내가 나옵니다.
-   - 다운로드: https://dotnet.microsoft.com/download/dotnet/10.0 에서 "Desktop Runtime"
-3. `Hopfour.exe`를 더블클릭해서 실행합니다. 별도 설치 과정은 없습니다.
+- **.NET이 필요하다는 안내가 나오면** [.NET 10 다운로드 페이지](https://dotnet.microsoft.com/download/dotnet/10.0)에서 **Desktop Runtime x64**를 설치한 뒤 다시 여세요.
+- **"Windows의 PC 보호" 또는 "알 수 없는 게시자"가 나오면** 아직 Windows용 게시자 인증서로 서명하지 않아서 나오는 안내입니다. 이 페이지에서 받은 파일이 맞는지 확인한 뒤 실행하세요. ([파일 확인 방법](#받은-파일-확인하기-선택))
 
-## 파일이 변조되지 않았는지 확인하기 (권장)
+## 업데이트
 
-각 릴리즈에는 `Hopfour.exe.sha256` 파일이 함께 올라갑니다. PowerShell에서 아래 명령으로 두 값이 같은지 확인하세요.
+Hopfour에서 **도움말 → 업데이트 확인**을 누르세요. 바뀐 내용은 [Releases](https://github.com/leesumin7766/hopfour-releases/releases)에서 볼 수 있습니다.
+
+## 삭제
+
+Hopfour를 닫고 설치 폴더(기본 `%LOCALAPPDATA%\Programs\Hopfour`)와 바로 가기를 지우면 됩니다. 설정까지 지우려면 `%APPDATA%\Hopfour`도 지우세요.
+
+## 받은 파일 확인하기 (선택)
+
+[최신 릴리즈](https://github.com/leesumin7766/hopfour-releases/releases/latest)의 `Hopfour.exe.sha256`을 `Hopfour.exe`와 같은 폴더에 받고, 설치하기 전에 그 폴더의 PowerShell에서 실행하세요. 두 값이 같으면 정상입니다.
 
 ```powershell
 (Get-FileHash .\Hopfour.exe -Algorithm SHA256).Hash
 Get-Content .\Hopfour.exe.sha256
 ```
 
-앞의 값(해시)이 뒤의 값과 같으면 받은 파일이 배포된 파일과 같습니다. 다르면 파일을 실행하지 말고 다시 받으세요.
-
-## 설정 파일
-
-설정은 `%APPDATA%\Hopfour\settings.json`에 저장됩니다. 파일을 지우면 기본 설정으로 시작합니다.
-
-## 버전과 변경 내용
-
-각 릴리즈 페이지에서 버전별 변경 내용을 볼 수 있습니다. 버전 번호는 `주.부.수` 형식입니다.
-
 ## 문제가 생기면
 
-- 실행이 안 되면 .NET 10 Desktop Runtime이 설치되어 있는지 먼저 확인하세요.
-- 문제를 발견하면 이 저장소의 **Issues**에 남겨 주세요. 재현 방법(사용한 Windows 버전, 어떤 작업을 했는지)을 적어 주시면 도움이 됩니다.
+[Issues](https://github.com/leesumin7766/hopfour-releases/issues)에 Windows 버전과 하던 작업을 적어 주세요.
