@@ -1,6 +1,10 @@
-# Hopfour
+# <img src="images/logo.png" width="36" alt="Hopfour 로고"> Hopfour
 
 **최대 4분할 + 탭**을 지원하는 가벼운 한국어 파일 관리자입니다. (Windows 10/11, 64비트)
+
+Hopfour는 토끼가 깡충(hop) 뛰듯 네 개(four)의 창을 가볍게 오간다는 뜻입니다. 로고의 토끼와 네 칸도 여기서 왔습니다.
+
+![Hopfour 4분할 화면](images/screenshot.png)
 
 ## 설치
 
